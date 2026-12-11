@@ -1,0 +1,44 @@
+[
+  {
+    "file": "assets/minuscule-chat-atelier.jpg",
+    "group": "minuscule",
+    "width": 1152,
+    "height": 1536,
+    "source": ""
+  },
+  {
+    "file": "assets/minuscule-chat-detail.jpg",
+    "group": "minuscule",
+    "width": 1152,
+    "height": 1536,
+    "source": ""
+  },
+  {
+    "file": "assets/minuscule-fleurs.jpg",
+    "group": "minuscule",
+    "width": 864,
+    "height": 1536,
+    "source": ""
+  },
+  {
+    "file": "assets/paysages-voilier.jpg",
+    "group": "paysages",
+    "width": 1047,
+    "height": 1536,
+    "source": ""
+  },
+  {
+    "file": "assets/paysages-meduses.jpg",
+    "group": "paysages",
+    "width": 1290,
+    "height": 1536,
+    "source": ""
+  },
+  {
+    "file": "assets/paysages-nature-morte.jpg",
+    "group": "paysages",
+    "width": 1536,
+    "height": 1152,
+    "source": ""
+  }
+]

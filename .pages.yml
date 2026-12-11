@@ -1,0 +1,62 @@
+media:
+  input: assets
+  output: assets
+content:
+- name: new-artworks
+  label: Œuvres ajoutées
+  type: file
+  path: new-artworks.json
+  list: true
+  fields:
+  - name: file
+    label: Photo
+    type: image
+    required: true
+  - name: group
+    label: Collection
+    type: select
+    required: true
+    options:
+      values:
+      - value: mer-peintures
+        label: La mer · Peintures
+      - value: mer-gravures
+        label: La mer · Gravures
+      - value: enfance
+        label: Enfance
+      - value: allaitement
+        label: Allaitement
+      - value: maternite
+        label: Maternité
+      - value: nus
+        label: Nus
+      - value: danse
+        label: Danse
+      - value: minuscule
+        label: Minuscule
+      - value: paysages
+        label: Paysages
+      - value: autres
+        label: Autres regards
+  - name: width
+    type: number
+    hidden: true
+  - name: height
+    type: number
+    hidden: true
+  - name: source
+    type: string
+    hidden: true
+- name: instagram
+  label: Photos Instagram
+  type: file
+  path: site-settings.json
+  fields:
+  - name: instagram1
+    label: Première photo
+    type: image
+    required: true
+  - name: instagram2
+    label: Deuxième photo
+    type: image
+    required: true
